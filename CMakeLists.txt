@@ -78,7 +78,7 @@ target_include_directories(${EXECUTABLE} PRIVATE
     "${CMAKE_CURRENT_SOURCE_DIR}/src"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/ap"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/bsp"
-    "${CMAKE_CURRENT_SOURCE_DISR}/src/hw"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/hw"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/common"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/common/hw/include"
 )
